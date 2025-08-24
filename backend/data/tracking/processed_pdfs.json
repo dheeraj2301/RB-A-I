@@ -1,0 +1,47 @@
+{
+  "RBI_CIRCULAR": {
+    "file_path": "data\\pdfs\\rbi_circular.pdf",
+    "file_hash": "48ae2b8d6c776a8f7a096d48988e6aba7faf03a6bf7dfe74fec74006205bb3b0",
+    "file_size": 498850,
+    "processed_at": "2025-08-24T09:56:55.202536",
+    "processing_metadata": {
+      "num_chunks": 10,
+      "num_sections": 1,
+      "processing_method": "heading_based_extraction",
+      "document_ids": [
+        "RBI_CIRCULAR_0",
+        "RBI_CIRCULAR_1",
+        "RBI_CIRCULAR_2",
+        "RBI_CIRCULAR_3",
+        "RBI_CIRCULAR_4",
+        "RBI_CIRCULAR_5",
+        "RBI_CIRCULAR_6",
+        "RBI_CIRCULAR_7",
+        "RBI_CIRCULAR_8",
+        "RBI_CIRCULAR_9"
+      ]
+    }
+  },
+  "RBI_CIRCULAR2": {
+    "file_path": "data\\pdfs\\rbi_circular2.pdf",
+    "file_hash": "e34c8c233e486f0f26332051ebe1448842b0ca78bd3025e0c914d9a18e7ca141",
+    "file_size": 1590457,
+    "processed_at": "2025-08-24T10:09:26.996618",
+    "processing_metadata": {
+      "num_chunks": 9,
+      "num_sections": 1,
+      "processing_method": "heading_based_extraction",
+      "document_ids": [
+        "RBI_CIRCULAR2_0",
+        "RBI_CIRCULAR2_1",
+        "RBI_CIRCULAR2_2",
+        "RBI_CIRCULAR2_3",
+        "RBI_CIRCULAR2_4",
+        "RBI_CIRCULAR2_5",
+        "RBI_CIRCULAR2_6",
+        "RBI_CIRCULAR2_7",
+        "RBI_CIRCULAR2_8"
+      ]
+    }
+  }
+}
